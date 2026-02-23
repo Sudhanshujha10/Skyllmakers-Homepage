@@ -23,7 +23,7 @@ const slides: Slide[] = [
     headline: "New & Upcoming Courses",
     subheadline: "Limited Seats Available",
     backgroundImage:
-      "https://private-us-east-1.manuscdn.com/sessionFile/pS5QBRzbTmCCMLuC5rZPBf/sandbox/XKj5NsqGMUS5wEbsaQOaPk-img-1_1771867934000_na1fn_aGVyby1sYXRlc3QtY291cnNlcw.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvcFM1UUJSemJUbUNDTUx1QzVyWlBCZi9zYW5kYm94L1hLajVOc3FHTVVTNXdFYnNhUU9hUGstaW1nLTFfMTc3MTg2NzkzNDAwMF9uYTFmbl9hR1Z5Ynkxc1lYUmxjM1F0WTI5MWNuTmxjdy5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=N0iKaEIgB44~fnu6FPaR8X1Veom6j-LkLJxWuSBNAr5ZRzKkiUgYLudS3dqutIaAam8J3z4x7dWBNoyjD0m2QCzsvu~ZQMTK3dTapmEkFbp-uypPuEuKLqYCkeJJj-LDyiqXIaQY7lM4tOqNva1aDZ~Io~KEjOBJoB8drkFZC7vm39SZ3i~SbiCE~uqbM3ri1XH259Plli6ZFwoXLl8LxKUAnokvUzdgzftXqULMB1AdPvylCjY5XqpgSeeAz~xa02Hx7keNkge1uPRStz22BLIcMMtZnqiV2W6F33D0Mbf43AN~1MzW2dnyzGiMHvNgXAG3PqC0aOW1VNSah5TSHQ__",
+      "https://private-us-east-1.manuscdn.com/user_upload_by_module/session_file/310519663377941049/EKGjzYiwnUDAVhnU.jpg?Expires=1803414260&Signature=IlQWu2AHUq9zASXQ0zBaGmKuwn7MTO1jvxBtKvvePcOVjQFvzPpxqTMJz-PnapXV-WO9AbCGucuc81ju9cruVMBPKopIlCcm7PgexD-hVNfbNAXXAoWFcCi4UvSmlFKUALjpLTcbKX2Gaeut~traCuVI9ywIKSsaaJ0761GkhAvh32F2yUyx7xh4UetaPUzhDxaRA1rKoQcIJ76zUqizEc9B75vdwkZrzyK6xUfUPgk-HY~Y9akFJbVuM-t936KC4yBEYsqt2PRRf6Rjn-EBAyDSTL3sWHddq3YVnJTh4Vloek0yijTwk4wNqES1BTuDiEQHa37xwyZLodceMCqU0g__&Key-Pair-Id=K2HSFNDJXOU9YS",
     content: (
       <div className="flex flex-col md:flex-row gap-6 justify-center items-center">
         <motion.div
@@ -102,7 +102,7 @@ const slides: Slide[] = [
     headline: "Trending Live Programs",
     subheadline: "Join Interactive Online Classes with Industry Experts",
     backgroundImage:
-      "https://private-us-east-1.manuscdn.com/sessionFile/pS5QBRzbTmCCMLuC5rZPBf/sandbox/XKj5NsqGMUS5wEbsaQOaPk-img-2_1771867933000_na1fn_aGVyby10cmVuZGluZy1saXZl.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvcFM1UUJSemJUbUNDTUx1QzVyWlBCZi9zYW5kYm94L1hLajVOc3FHTVVTNXdFYnNhUU9hUGstaW1nLTJfMTc3MTg2NzkzMzAwMF9uYTFmbl9hR1Z5YnkxMGNtVnVaR2x1Wnkxc2FYWmwucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTkyMCxoXzE5MjAvZm9ybWF0LHdlYnAvcXVhbGl0eSxxXzgwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=reKyy8g-q~WTC~sSM~y2yHlCWegyxe1H7TyxjaZ0~KWDkOjQEWesl6XeQs0KM-sgbCyN1FftEd4oGq~sw44zYgNGy5evBiOecbIScfVVCoU8GXL6fy3n5-oNcpBJmX98GnO0LA2W8xlhfse9ALlUirif4lITfRHku3HZZt0c69PEQ0H92O5u5kbBwo1rAcTv3-5fjmbyhJSmIX0KzmC3owv9NsfQFQ6DABA9ciLRJ64WfwnBtI0MRAh~RbE6nYARLIVUnJt3uT91uGoQsx1b5P6zfWDrC5U28K-zcBkmQhD6xl161S9xAVLDMeaLWMM4JtysEu66UOao5J4WWKOylQ__",
+      "https://private-us-east-1.manuscdn.com/user_upload_by_module/session_file/310519663377941049/TEKoCZSGhCEWCVPS.webp?Expires=1803414263&Signature=XCXQ4hIdIKOcOo2w8gwgQ9-d90zMIf2hgFKEv8rYDRC-XABnaUw~peTEsVJc8plGOWPpwTlPIw20N7HTR8MKSRgxiYs7KQIWoXszfP7YFu0y0WrSdWOUwZJs0zvrV3mM2F7kHd2qmKUkvq2yiWrYnWG7kmk79Jng9HbezlPY1Gn5MwkY~rA0zIaemZoQeFZz~LA8LLU-yDK4J84Bcuj95WZMBYiH5p5kQrde~SkmZh8Bx1QhCQQ0rXzIamaU~U9nMLt0AaFYhC7Ok~0JQZu8eragEkwGLq-U5S7hQRzTmIsUshJoyO4k5fV8dkpZTsxeF37KgMh0JhXZ1b4SlzxKtw__&Key-Pair-Id=K2HSFNDJXOU9YS",
     content: (
       <motion.div
         initial={{ opacity: 0, scale: 0.95 }}
@@ -148,7 +148,7 @@ const slides: Slide[] = [
     headline: "AI Courses to Learn in 2026",
     subheadline: "Don't Get Left Behind - Future-Proof Your Career",
     backgroundImage:
-      "https://private-us-east-1.manuscdn.com/sessionFile/pS5QBRzbTmCCMLuC5rZPBf/sandbox/XKj5NsqGMUS5wEbsaQOaPk-img-3_1771867936000_na1fn_aGVyby1haS0yMDI2.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvcFM1UUJSemJUbUNDTUx1QzVyWlBCZi9zYW5kYm94L1hLajVOc3FHTVVTNXdFYnNhUU9hUGstaW1nLTNfMTc3MTg2NzkzNjAwMF9uYTFmbl9hR1Z5YnkxaGFTMHlNREkyLnBuZz94LW9zcy1wcm9jZXNzPWltYWdlL3Jlc2l6ZSx3XzE5MjAsaF8xOTIwL2Zvcm1hdCx3ZWJwL3F1YWxpdHkscV84MCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODc2MTYwMH19fV19&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=Tfn~d9Y7mNXfJ8dALLiXgMDsI5J8erBQhGN144ky8p8pdwUxkg8sx08vRWdqPj6i5laCFeROSBecUSrVYyCE369JxmhZkkqpJcYBPB5XHwmDSkyWIMXjTtvJfTzkxt4ZoI2JaEHquDKC3hVCU1fust61ZxJWmobAVshDvPWPtmiuOOV-hV6HoXE1fp2oa-bCjxF461K3pHM8cgHjz84~Q3KwezOEDYWkkcsdRWNEpYt8dLmrlL4E6TeAUu5tD8RGwwmRqj0Zu4J3GUG5HkjQ0b2a4j8s~wIUr7afrfY0UtPKihSu0qj9sj4hQMtxvm2uxbCk~sS8PYf~4yEQz-yNUw__",
+      "https://private-us-east-1.manuscdn.com/user_upload_by_module/session_file/310519663377941049/ISYvyXOWzAlBUmiS.jpg?Expires=1803414265&Signature=dnECI2O1zZYfSlMPsmTm8ULAPm0DkErVWPSRDOj1yvTHtMGAWk6QHCb9M~SIPlw3Rb0nF8OjBE5pkHjDPqWPuMmTs8R74T9ZAVKSPeGlISvjg6OP1WD1ASDXewPF0BRnJdI5avkWOHYfdJ~czacFi-lVbP3kXeX-GLWL0yrAc36qrSnhVn-0b3maE3x3O4DxTWEb66mqC-WTz7fB0Z7SmdKxiOZYY8tv874-sY~rMatYpjzyd3xgKwCAF6Ykh6CVhi1cZgkvB-77RvZfz1PsyFi5s014Vd1EEVw45yOgzRh1nRsnon3S4FwhWRveiId25vNbRqJdZGDI4TWYF84Zuw__&Key-Pair-Id=K2HSFNDJXOU9YS",
     content: (
       <motion.div
         initial={{ opacity: 0, y: 20 }}
@@ -183,7 +183,7 @@ const slides: Slide[] = [
     headline: "FREE Webinar: AIML Using Generative AI",
     subheadline: "Learn from Industry Experts - Live Interactive Session",
     backgroundImage:
-      "https://private-us-east-1.manuscdn.com/sessionFile/pS5QBRzbTmCCMLuC5rZPBf/sandbox/XKj5NsqGMUS5wEbsaQOaPk-img-4_1771867931000_na1fn_aGVyby1haW1sLXdlYmluYXI.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvcFM1UUJSemJUbUNDTUx1QzVyWlBCZi9zYW5kYm94L1hLajVOc3FHTVVTNXdFYnNhUU9hUGstaW1nLTRfMTc3MTg2NzkzMTAwMF9uYTFmbl9hR1Z5YnkxaGFXMXNMWGRsWW1sdVlYSS5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=MqPT54R507pLvaa367wY6fpP3N0i7xQ2GXO3UCUeoR9TpGcn4CSfdksUfU5BtxFWc9vbkYbo4CTq4GCjBSnkcEUjtDFBOnnS8lb2qpOE8DWkagXKXLoL0cVhkxxaOhnxMZkGOYBxFuZHn-kZ44IXPph0DpSvVXFOOoqSa~ZeJcp6wsR0jr5VJv17RQSLqgBFTpv3Hjpd6BCdPET2NuGPCbNSKJffumuKeNnx1LumVX4O9dsdJ~h9teSUntDOxVTl7sEux0EhbYLRoqc3-8tNDWc2tOb8vChi2bLrzF1Fou87I5hftsZQMPu-2im1ELW91Yg9cLtNSkke8b~-XmQ-mQ__",
+      "https://private-us-east-1.manuscdn.com/user_upload_by_module/session_file/310519663377941049/oggvvlnJcLoUZqdh.webp?Expires=1803414268&Signature=rbKNPn7A5vsEWMyLaXJsAoaNRVII0He9OCgS0uuZohxmePjQvgh7jujlYwnbF9KTuw6pdk7ti78JrMXIHbo0jPXpPQswfRdgRaKHcvFAfyX5cJumbogK-kvRJy0X~zZAoR9bgMiXsVkVFXbKfzjBi-UqV9iBQhFUXBk7Mk-ufLKSwJC3NGuHhG9W48vCdaI9eOTAGFcY1syU6MWwF6INPB3tQU2WrJd30NDiwGBwNeYP7S79XuncpzTwbn17Z~xlan1b4jrBAG-7wAvBdNAoLCjXIluWfsyeeLNj55Ut1moU~CzNCDGMzMVyjxia2qbigQh1MMvxbMEyg43NR~5LRw__&Key-Pair-Id=K2HSFNDJXOU9YS",
     content: (
       <motion.div
         initial={{ opacity: 0, scale: 0.95 }}
@@ -266,7 +266,7 @@ export default function EnhancedHeroSlider() {
         >
           {/* Background Image */}
           <div
-            className="absolute inset-0 bg-cover bg-center"
+            className="absolute inset-0 bg-cover bg-center blur-[3px] scale-105"
             style={{ backgroundImage: `url(${slide.backgroundImage})` }}
           >
             <div className="absolute inset-0 bg-gradient-to-r from-slate-900/70 via-slate-900/50 to-slate-900/70" />
